@@ -1,16 +1,14 @@
 ## Hi there 👋
+I'm MSH, a Developer & Minecraft Creator🎮 based in Bangladesh.
 
-<!--
-**NotMSHPlayz/NotMSHPlayz** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I design and build whatever I can imagine.
 
-Here are some ideas to get you started:
+If an idea pops into my head, chances are I'll build it and ship it.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+My main tech stack is react, JavaScript, CSS, HTML and Video Editing. My favorite tools are Visual Studio Code and Davinci Resolve.
+
+Fun Facts:
+I have Fish aquarium with so many Fish's
+I like Coffee and Tea
+Naruto and A Silent Voice is my favorite anime
+Hobbies: Anime, Gaming, Building Things
