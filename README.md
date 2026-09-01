@@ -1,5 +1,5 @@
 ## Hi there 👋
-I'm MSH, a Developer & Minecraft Creator🎮 based in Bangladesh.
+I'm MSH, a Developer & Content Creator🎮 based in Bangladesh.
 
 I design and build whatever I can imagine.
 
